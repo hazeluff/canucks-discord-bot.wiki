@@ -3,3 +3,7 @@ Build
 
 Execute
 - java
+
+Deployment
+- Windows (current)
+- Ubuntu (old)
