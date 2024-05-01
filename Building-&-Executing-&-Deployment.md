@@ -21,6 +21,7 @@ You will need to create your own Application in Discord Developer's Portal and g
 
 
 ## Windows (current)
+Run the bot using a batch (**.bat**) file and use **Task Scheduler** to schedule it to run on the system starting.
 
 ## Ubuntu (old)
 Install the following as a systemd service:
@@ -43,6 +44,6 @@ Install the following as a systemd service:
 Replace <PATH_TO_JAR>, <WORKING_DIR>, <BOT_SECRET_KEY> with actual values.
 
 When it is installed correctly, it can be controlled using:
-`sudo systemctl restart canucksbot`
-`sudo systemctl start canucksbot`
-`sudo systemctl stop canucksbot`
+`sudo systemctl restart canucksbot`  
+`sudo systemctl start canucksbot`  
+`sudo systemctl stop canucksbot`  
