@@ -28,5 +28,5 @@ I personally am using **jdk19**.
 
 ## IDE - Eclipse
 I use Eclipse, but you may use any IDE that works for you.  
-On 
+On [[Building & Executing & Deployment]](https://github.com/hazeluff/canucks-discord-bot/wiki/Building-&-Executing-&-Deployment) I show examples of my setup in Eclipse.
 **Download**: [https://eclipseide.org/](https://eclipseide.org/)
