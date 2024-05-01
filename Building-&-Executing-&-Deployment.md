@@ -46,6 +46,7 @@ Install the following as a systemd service:
 >   
 > [Install]  
 > WantedBy = multi-user.target  
+
 Replace <PATH_TO_JAR>, <WORKING_DIR>, <BOT_SECRET_KEY> with actual values.
 
 When it is installed correctly, it can be controlled using:  
