@@ -19,4 +19,14 @@ Persistent data (data kept between restarts) are stored in Mongo databases.
 **Download**: [https://www.mongodb.com/try/download/community](https://www.mongodb.com/try/download/community)
 
 # Development Environment Setup
-You will need maven installed to get the dependencies 
+You will need to have the JDK and Maven installed to compile and run the project.  
+A running database is not necessary to compile, but is needed for certain bot functions.
+
+## Java Developer Kid (JDK)
+I personally am using **jdk19**.
+**Download**: [https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html)
+
+## IDE - Eclipse
+I use Eclipse, but you may use any IDE that works for you.  
+On 
+**Download**: [https://eclipseide.org/](https://eclipseide.org/)
