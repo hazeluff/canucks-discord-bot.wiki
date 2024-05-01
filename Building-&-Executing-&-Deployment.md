@@ -44,7 +44,7 @@ The command is the same as above.
 
 ### Ubuntu (old)
 Install the following as a systemd service:  
-`canucks.service`
+`canucksbot.service`
 > [Unit]  
 > Description = CanucksBot Service  
 > After=network.target auditd.service mongod.service  
