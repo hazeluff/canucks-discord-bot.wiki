@@ -10,8 +10,8 @@ Maven is used to manage libraries and dependencies of the project.
 **Install**: [https://maven.apache.org/install.html](https://maven.apache.org/install.html)
 
 ### Discord4J
-The bot is based off of the work of the Discord4J team.
-Please Visit: [https://discord4j.com/](https://discord4j.com/) 
+The bot is based off of the work of the Discord4J team.  
+**Please Visit and Support**: [https://discord4j.com/](https://discord4j.com/) 
 
 ## Database - MongoDB
 Persistent data (data kept between restarts) are stored in Mongo databases.
