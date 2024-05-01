@@ -5,6 +5,7 @@ The output will be in the `/target` folder named  `canucksbot-<version>-jar-with
 This output contains all the jar dependencies required to run by itself (dependencies don't need to be installed separately when deployed)
 
 ## Flags
+The flags need to be prefixed with `-D`
 | Flag | Description |
 | --- | --- |
 | skipITs (default=false) | Skip running Integration Tests |
