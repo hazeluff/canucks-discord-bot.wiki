@@ -1,5 +1,5 @@
 # Build
-`mvn clean install -DskipITs -DskipUTs`
+> `mvn clean install -DskipITs -DskipUTs`
 
 The output will be in the `/target` folder named  `canucksbot-<version>-jar-with-dependencies.jar`. This output contains all the jar dependencies required to run by itself (dependencies don't need to be installed separately when deployed)
 
@@ -11,7 +11,8 @@ The output will be in the `/target` folder named  `canucksbot-<version>-jar-with
 
 
 # Execute
-`java -cp </path/to/jar> com.hazeluff.discord.bot.BotRunner <botkey>`  
+> `java -cp </path/to/jar> com.hazeluff.discord.bot.BotRunner <botkey>`  
+
 `</path/to/jar>` is the path to the compiled jar  
 `<botkey>` is the secret bot key (provided by your Discord App)
 
@@ -25,10 +26,10 @@ You will need to create your own Application in Discord Developer's Portal and g
 Run the bot using a batch (**.bat**) file and use **Task Scheduler** to schedule it to run on the system starting.  
 The command is the same as above.  
 `canucksbot.bat`  
-> java -cp </path/to/jar> com.hazeluff.discord.bot.BotRunner <botkey>
+> `java -cp </path/to/jar> com.hazeluff.discord.bot.BotRunner <botkey>`
 
 ## Ubuntu (old)
-Install the following as a systemd service:
+Install the following as a systemd service:  
 `canucks.service`
 > [Unit]  
 > Description = CanucksBot Service  
@@ -47,7 +48,7 @@ Install the following as a systemd service:
 > WantedBy = multi-user.target  
 Replace <PATH_TO_JAR>, <WORKING_DIR>, <BOT_SECRET_KEY> with actual values.
 
-When it is installed correctly, it can be controlled using:
+When it is installed correctly, it can be controlled using:  
 `sudo systemctl restart canucksbot`  
 `sudo systemctl start canucksbot`  
 `sudo systemctl stop canucksbot`  
