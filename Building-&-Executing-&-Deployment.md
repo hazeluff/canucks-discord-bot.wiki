@@ -11,9 +11,10 @@ The output will be in the `/target` folder named  `canucksbot-<version>-jar-with
 
 
 # Execute
-`java -cp </path/to/jar> com.hazeluff.discord.bot.BotRunner <botkey>`
-_</path/to/jar>_ is the path to the compiled jar
+`java -cp </path/to/jar> com.hazeluff.discord.bot.BotRunner <botkey>`  
+_</path/to/jar>_ is the path to the compiled jar  
 _<botkey>_ is the secret bot key (provided by your Discord App)
+
 # Deployment
 ## Discord Bot Key
 You will need to create your own Application in Discord Developer's Portal and get the token for its bot.  
