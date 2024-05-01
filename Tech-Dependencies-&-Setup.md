@@ -19,6 +19,8 @@ Persistent data (data kept between restarts) are stored in Mongo databases.
 **Download**: [https://www.mongodb.com/try/download/community](https://www.mongodb.com/try/download/community)
 
 # Development Environment Setup
+The following are things you need or may need on your local machine to run/compile the code base.
+
 You will need to have the JDK and Maven installed to compile and run the project.  
 A running database is not necessary to compile, but is needed for certain bot functions.
 
