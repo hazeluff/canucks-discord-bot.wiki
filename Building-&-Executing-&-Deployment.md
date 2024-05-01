@@ -36,7 +36,7 @@ Install the following as a systemd service:
 > After=network.target auditd.service mongod.service  
 >   
 > [Service]  
-> Environment=PATH_TO_JAR=<PATH_TO_JAR>
+> Environment=PATH_TO_JAR=<PATH_TO_JAR>  
 > Environment=BOT_KEY=<BOT_SECRET_KEY>  
 > WorkingDirectory=<WORKING_DIR>  
 > ExecStart = /usr/bin/java -cp $PATH_TO_JAR com.hazeluff.discord.bot.BotRunner $BOT_KEY  
