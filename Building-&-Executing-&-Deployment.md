@@ -22,9 +22,9 @@ Configurations are provided to the bot via [Config.java](https://github.com/haze
 The property should be provided as VM arguments (`-D<property>`).  
 | Purpose | Property(s) |
 | --- | --- |
-| Skip fetching NHL Games (debug/dev) | `load.games` (default=true) |
-| Updating Slash Commands with Discord | `deploy.scripts` (default=false) |
 | Configure MongoDB | `mongo.host`, `mongo.port`, `mongo.username`, `mongo.password` |
+| Updating Slash Commands with Discord | `deploy.scripts` (default=false) |
+| Skip fetching NHL Games (debug/dev) | `load.games` (default=true) |
 
 # Deployment
 ## Discord Bot Key
