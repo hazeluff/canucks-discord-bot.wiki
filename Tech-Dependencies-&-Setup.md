@@ -1,5 +1,6 @@
 ## Java
-The code is compiled to be executed in the **JAVA SE 1.8**
+The code is compiled to be executed in the environment:  
+**JAVA SE 1.8**
 
 ## Java Dependencies - Maven
 
