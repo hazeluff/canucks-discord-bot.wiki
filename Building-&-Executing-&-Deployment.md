@@ -21,6 +21,8 @@ The output will be in the `/target` folder named  `canucksbot-<version>-jar-with
 You will need to create your own Application in Discord Developer's Portal and get the token for its bot.  
 ![image](https://github.com/hazeluff/canucks-discord-bot/assets/6835005/33635de0-1a08-4da7-9984-116e00adb2bf)
 
+## MongoDB
+MongoDB needs to be running for the bot to function. The database can be running anywhere and the bot can be configured to point to other servers (See: .
 
 ## Windows (current)
 Run the bot using a batch (**.bat**) file and use **Task Scheduler** to schedule it to run on the system starting.  
