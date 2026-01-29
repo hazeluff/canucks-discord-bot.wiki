@@ -24,7 +24,7 @@ This section is for things you need or may need on your local machine to run/com
 You will need to have the JDK and Maven installed to compile and run the project.  
 A running database is not necessary to compile, but is needed for certain bot functions.
 
-## Java Developer Kid (JDK)
+## Java Developer Kit (JDK)
 I personally am using **jdk19**.
 **Download**: [https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html)
 
