@@ -1,5 +1,5 @@
 # Build
-> `mvn clean install -DskipITs -DskipUTs`
+> `mvn clean install`
 
 The output will be in the `/target` folder named  `canucksbot-<version>-jar-with-dependencies.jar`.  
 This output contains all the jar dependencies required to run by itself (dependencies don't need to be installed separately when deployed)
@@ -8,8 +8,8 @@ This output contains all the jar dependencies required to run by itself (depende
 The flags need to be prefixed with `-D`
 | Flag | Description |
 | --- | --- |
-| skipITs (default=false) | Skip running Integration Tests |
-| skipUTs (default=false) | Skip running Unit Tests |
+| skipITs (default=true) | Skip running Integration Tests |
+| skipUTs (default=true) | Skip running Unit Tests |
 
 
 # Execute
